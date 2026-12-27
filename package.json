@@ -1,17 +1,20 @@
+
 {
   "name": "AssalamTelecom",
   "version": "1.0.0",
   "description": "",
   "main": "server.js",
+  "engines": {
+    "node": "22.13.0"
+  },
   "scripts": {
-  "install-server": "npm install",
-  "start": "node server.js",
-  "server": "nodemon server.js",
-  "dev": "nodemon server.js",
-  "render-postbuild": "echo 'No client build step required'",
-  "test": "node tests/run.js"
-},
-
+    "install-server": "npm install",
+    "start": "node server.js",
+    "server": "nodemon server.js",
+    "dev": "nodemon server.js",
+    "render-postbuild": "echo 'No client build step required'",
+    "test": "node tests/run.js"
+  },
   "author": "",
   "license": "ISC",
   "dependencies": {
